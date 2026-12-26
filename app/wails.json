@@ -1,0 +1,8 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "EnteAuthViewer",
+  "wailsjsdir": "build/bin",
+  "outputfilename": "EnteAuthViewer",
+  "author": { "name": "7979774" },
+  "info": { "productName": "Ente Auth Viewer", "productVersion": "0.1.0", "comments": "Unofficial viewer for Ente Auth codes" }
+}
